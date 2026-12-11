@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter, VS Code и macOS
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Локальные настройки и временные файлы
+.env
+.env.*
+*.log
+*.tmp
+*.swp
+*~
+
+# Исходные данные хранятся локально до подтверждения условий распространения
+/projects/*/data/*.csv
